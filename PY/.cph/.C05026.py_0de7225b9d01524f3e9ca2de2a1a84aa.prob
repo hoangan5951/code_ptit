@@ -1,0 +1,1 @@
+{"name":"Local: C05026","url":"c:\\Users\\admin\\Desktop\\code_ptit\\PY\\C05026.py","tests":[{"id":1796193415995,"input":"4\n8 2 3 4\n5 6 7 8\n9 10 11 12\n13 14 15 16","output":"1\n2 3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\code_ptit\\PY\\C05026.py","group":"local","local":true}

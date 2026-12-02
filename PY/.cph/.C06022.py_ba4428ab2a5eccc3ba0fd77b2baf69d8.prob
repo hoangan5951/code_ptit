@@ -1,0 +1,1 @@
+{"name":"Local: C06022","url":"c:\\Users\\admin\\Desktop\\code_ptit\\PY\\C06022.py","tests":[{"id":1796191428139,"input":"2\nAbc ddd abdc aaa bbb abc ddD XY\naBc\nACHDNC XXXX YYYY ABC ABC XXXX\nXxXx","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\code_ptit\\PY\\C06022.py","group":"local","local":true}

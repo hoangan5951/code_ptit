@@ -1,5 +1,4 @@
-s1 = input()
-s2 = input()
-for s in s1:
-    if s in s2:
-        print(s)
+s1 = input().split()
+s2 = input().split()
+ket_qua = sorted(set(s1) - set(s2))
+print(*ket_qua)
