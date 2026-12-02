@@ -1,0 +1,1 @@
+{"name":"Local: C05011","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C05011.py","tests":[{"id":1795778409715,"input":"1\n2  2\n1  2\n3  4","output":"Test 1:\n5 11\n11 25"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C05011.py","group":"local","local":true}

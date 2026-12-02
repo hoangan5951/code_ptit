@@ -1,0 +1,1 @@
+{"name":"Local: C04019","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C04019.py","tests":[{"id":1792387778166,"input":"2\n10\n1 2 3 1 2 3 1 2 3 1\n10\n1 2 3 4 5 6 7 8 9 0","output":"1\n1 2 3 4 5 6 7 8 9 0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C04019.py","group":"local","local":true}

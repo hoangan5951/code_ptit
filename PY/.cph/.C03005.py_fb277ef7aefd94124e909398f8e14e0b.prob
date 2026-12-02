@@ -1,0 +1,1 @@
+{"name":"Local: C03005","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03005.py","tests":[{"id":1792333499851,"input":"5 8","output":"(5,6)\n(5,7)\n(5,8)\n(6,7)\n(7,8)"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03005.py","group":"local","local":true}

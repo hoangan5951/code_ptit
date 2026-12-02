@@ -1,0 +1,1 @@
+{"name":"Local: C03025","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03025.py","tests":[{"id":1790923745199,"input":"2\n23 199\n2345 6789","output":"1\n15"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03025.py","group":"local","local":true}

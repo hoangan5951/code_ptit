@@ -1,0 +1,1 @@
+{"name":"Local: C03033","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03033.py","tests":[{"id":1791215202707,"input":"3\n60\n128\n10000","output":"60 = 2^2 * 3^1 * 5^1\n128 = 2^7\n10000 = 2^4 * 5^4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03033.py","group":"local","local":true}

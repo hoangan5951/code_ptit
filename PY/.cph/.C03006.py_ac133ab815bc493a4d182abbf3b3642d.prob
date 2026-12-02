@@ -1,0 +1,1 @@
+{"name":"Local: C03006","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03006.py","tests":[{"id":1791216986188,"input":"3\n60\n128\n10000","output":"Test 1: 2(2) 3(1) 5(1)\nTest 2: 2(7)\nTest 3: 2(4) 5(4)"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C03006.py","group":"local","local":true}

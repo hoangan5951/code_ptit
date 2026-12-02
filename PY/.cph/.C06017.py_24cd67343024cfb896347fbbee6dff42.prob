@@ -1,0 +1,1 @@
+{"name":"Local: C06017","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C06017.py","tests":[{"id":1795598921086,"input":"abc ab ab ab abcd\nab abc","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\C06017.py","group":"local","local":true}

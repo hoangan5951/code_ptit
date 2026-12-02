@@ -1,0 +1,1 @@
+{"name":"Local: B13","url":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\kiem_tra\\B13.py","tests":[{"id":1795435974627,"input":"1\n4","output":"Test 1:\n1 1 1 1\n1 5 5 5\n1 5 14 14\n1 5 14 30"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\admin\\Desktop\\learn\\Py\\code_ptit\\kiem_tra\\B13.py","group":"local","local":true}
